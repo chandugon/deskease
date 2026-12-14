@@ -1,6 +1,16 @@
-# DeskEase – Smart IT Helpdesk Management System
+<img width="1532" height="714" alt="image" src="https://github.com/user-attachments/assets/b52d2f1a-8a40-424d-a345-63e0525aa0f7" /># DeskEase – Smart IT Helpdesk Management System
 
 A small, responsive MERN-stack application for recording and managing internal IT support requests. Employees can submit issues; a support team can search, filter, prioritize, update and resolve them.
+
+## Live Demo
+
+- **Frontend Application:** https://deskease-1.onrender.com
+- **Backend API:** https://deskease-g4nn.onrender.com
+- **Backend Health Check:** https://deskease-g4nn.onrender.com/api/health
+- **GitHub Repository:** https://github.com/chandugon/deskease
+
+The application is deployed using Render, with MongoDB Atlas
+used for persistent database storage.
 
 ## Features
 - Create, read, update and delete support tickets.
@@ -178,3 +188,14 @@ Ticket controller
    v
 MongoDB database (deskease / tickets collection)
 ```
+
+
+<img width="1535" height="822" alt="image" src="https://github.com/user-attachments/assets/9d852127-e1b2-4e0d-95a3-02b7698e62a4" />
+<img width="1516" height="758" alt="image" src="https://github.com/user-attachments/assets/b13fedd9-bfd6-4c06-80ce-d1dd83a51516" />
+<img width="1535" height="766" alt="image" src="https://github.com/user-attachments/assets/ac7d44ae-9958-469b-b78a-4cc1f70623c9" />
+<img width="1532" height="774" alt="image" src="https://github.com/user-attachments/assets/3d5e4c21-94e1-458a-ae86-34a938ce355d" />
+<img width="1532" height="714" alt="image" src="https://github.com/user-attachments/assets/4c488843-3951-4973-89dd-94fcfe9425f6" />
+
+
+
+
