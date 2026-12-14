@@ -1,4 +1,4 @@
-<img width="1532" height="714" alt="image" src="https://github.com/user-attachments/assets/b52d2f1a-8a40-424d-a345-63e0525aa0f7" /># DeskEase – Smart IT Helpdesk Management System
+# DeskEase – Smart IT Helpdesk Management System
 
 A small, responsive MERN-stack application for recording and managing internal IT support requests. Employees can submit issues; a support team can search, filter, prioritize, update and resolve them.
 
